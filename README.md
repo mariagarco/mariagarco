@@ -1,14 +1,18 @@
-<div align="center">
-  <h1>
-    ¡Hola! 
-    <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
-    soy María ✨
-  </h1>
+<h1 align="center">
+  ¡Hola! 
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+  soy María ✨
+</h1>
 
-  <p style="font-size: 16px;">
-    <em>filóloga inglesa que encontró su sitio entre líneas de código y vulnerabilidades</em> 🌸
-  </p>
-</div>
+<p align="center" style="font-size: 16px;">
+  <em>filóloga inglesa que encontró su sitio entre líneas de código y vulnerabilidades 🌸</em>
+</p>
+
+<p align="center" style="font-size: 16px;">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" 
+       alt="GitHub Edu" width="16" height="16">
+  Mi GitHub educativo → https://github.com/3063940
+</p>
 
 ## 🌷 Sobre mí
  
@@ -33,7 +37,6 @@ Terminé DAM y tuve la suerte de conseguir unas prácticas en **NTT DATA** como 
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" width="16" height="16"> IntelliJ IDEA  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git / GitHub" width="16" height="16"> Git / GitHub  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="16" height="16"> Flutter
-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub Edu" width="16" height="16"> Mi GitHub educativo → https://github.com/3063940
  
 ## 🔐 La ciberseguridad
 
