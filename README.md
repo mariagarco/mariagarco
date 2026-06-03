@@ -18,7 +18,7 @@
  
 En un lugar perdido de Murcia, cuyo nombre sí recuerdo pero quiero mantener en secreto, me encuentro aprendiendo, estudiando e investigando sobre desarrollo y ciberseguridad.
  
-Aunque empecé mi camino por Granada, estudiando **Estudios Ingleses** — enamorándome de la lingüística, el porqué del lenguaje, la literatura... — terminé entre líneas de código en **DAM (Desarrollo de Aplicaciones Multiplataforma)**.
+Aunque empecé mi camino por Granada, estudiando el grado en **Filología Inglesa** — enamorándome de la lingüística, el porqué del lenguaje, la literatura... — terminé entre líneas de código en **DAM (Desarrollo de Aplicaciones Multiplataforma)**.
  
 Terminé DAM y tuve la suerte de conseguir unas prácticas en **NTT DATA** como **Junior Backend Developer**, justamente una de las ramas que más me ha gustado siempre de la programación. Aunque en mi tiempo libre siga investigando y estudiando sobre ciberseguridad — porque uno de mis objetivos es saber crear una aplicación completamente segura: conocer de principio a fin cómo actuar. 🔐
  
