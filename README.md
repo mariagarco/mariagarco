@@ -26,7 +26,6 @@ Terminé DAM y tuve la suerte de conseguir unas prácticas en **NTT DATA** como 
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="16" height="16"> JavaScript  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="16" height="16"> Python  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="16" height="16"> Java  
-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="16" height="16"> Dart (Flutter)  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="16" height="16"> MySQL  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="16" height="16"> PostgreSQL  
 - <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="16" height="16"> Microsoft SQL Server  
@@ -47,7 +46,7 @@ La ciberseguridad me engancha porque es investigación pura: nunca hay dos casos
  
 ---
  
-## 📬 contacto
+## 📬 Contacto
 
 <div>
 
